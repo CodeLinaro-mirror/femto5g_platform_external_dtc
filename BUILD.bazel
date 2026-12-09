@@ -98,6 +98,9 @@ cc_binary(
     ],
     copts = COPTS,
     defines = ["NO_YAML"],
+    visibility = [
+        "//visibility:public",
+    ],
     deps = [":libfdt"],
 )
 
